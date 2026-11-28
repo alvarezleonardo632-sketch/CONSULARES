@@ -1,0 +1,8 @@
+{
+  "name": "CronoConsulado",
+  "description": "Planificador de Ruta Crítica para Trámites Consulares, Nacionalidad LMD, Visados y Pasaporte Español.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
